@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+*.mp4
+*.webm
+*.mov
+.env*
+.DS_Store

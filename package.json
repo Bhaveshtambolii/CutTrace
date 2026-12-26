@@ -1,0 +1,30 @@
+{
+  "name": "cuttrace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline video revision review",
+  "license": "Apache-2.0",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test.cjs",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "app.cuttrace.desktop",
+    "productName": "CutTrace",
+    "files": [
+      "index.html",
+      "main.cjs",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  }
+}
